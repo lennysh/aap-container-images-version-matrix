@@ -49,7 +49,7 @@ image_inspector_image_paths:
   - path: "registry.redhat.io/ansible-automation-platform-27/de-minimal-rhel9"
   - path: "registry.redhat.io/ansible-automation-platform-27/de-supported-rhel9"
 
-  - path: "registry.redhat.io/ansible-automation-platform-25/ansible-dev-tools-rhel9"
+  - path: "registry.redhat.io/ansible-automation-platform-25/ansible-dev-tools-rhel8"
   - path: "registry.redhat.io/ansible-automation-platform-26/ansible-dev-tools-rhel9"
   - path: "registry.redhat.io/ansible-automation-platform-27/ansible-dev-tools-rhel9"
 
