@@ -3,9 +3,7 @@ b39d775d30714408d06d0d1485290d2ae8099c02901d2d7976ac48538611fafd:
   digest: "sha256:b39d775d30714408d06d0d1485290d2ae8099c02901d2d7976ac48538611fafd"
   image_tags:
     - "1793374965"
-    - "2.0"
     - "2.0-1793374965"
-    - "latest"
   created: "2026-10-30 16:06:45 UTC"
   ansible_core_version: "2.16.19"
   python_version: "3.12.15"
